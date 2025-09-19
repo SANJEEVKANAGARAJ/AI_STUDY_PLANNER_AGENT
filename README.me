@@ -1,0 +1,48 @@
+# 📘 AI Study Planner with RAG + LangGraph
+
+An **AI-powered study assistant** that helps you:
+- 📂 Upload documents (PDF/TXT) and query them using **RAG (Retrieval Augmented Generation)**
+- 💬 Chat with an AI tutor (ChatGPT-style interface)
+- 📅 Generate structured **study plans** for any topic
+- 🗓 Add study tasks directly to **Google Calendar**
+
+---
+
+## 🚀 Features
+- **RAG Integration** → Upload your own PDFs/TXT files and query them via AI.
+- **ChatGPT-style Chat** → Interactive chat UI using Streamlit’s `st.chat_message`.
+- **Study Planner** → Generate day-wise study plans with expandable tasks.
+- **Calendar Integration** → Add study tasks/events directly to your Google Calendar.
+- **LangGraph Backend** → Modular graph-based orchestration for LLM + RAG + Calendar.
+
+---
+
+## 🛠 Tech Stack
+### Frontend
+- [Streamlit](https://streamlit.io/) → UI
+- Python `requests` → Backend API calls
+
+### Backend
+- [FastAPI](https://fastapi.tiangolo.com/) → API framework
+- [LangGraph](https://www.langchain.com/langgraph) → Graph-based AI orchestration
+- [LangChain](https://www.langchain.com/) → RAG + LLM tools
+- Google Calendar API → Event scheduling
+- SQLite / Vector DB (Qdrant / FAISS) → Document embeddings
+
+---
+
+## 📂 Project Structure
+ai-study-planner/
+│── backend/
+│ ├── main.py # FastAPI entrypoint
+│ ├── rag_handler.py # File upload + embedding
+│ ├── planner.py # Study plan generation
+│ ├── chat.py # Chat endpoint with LangGraph
+│ ├── calendar.py # Google Calendar integration
+│ └── requirements.txt
+│
+│── frontend/
+│ ├── app.py # Streamlit UI
+│ └── requirements.txt
+│
+│── README.md
